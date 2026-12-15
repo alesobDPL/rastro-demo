@@ -1,0 +1,13 @@
+name: privacy-ci
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  privacy-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - uses: alesobDPL/rastro@e5babc4a24f01a0c953f642c008ff36e63ff6d9a  # feat/privacy-ci
+        with: { fail-on: sensitive }

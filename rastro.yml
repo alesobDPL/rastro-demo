@@ -1,0 +1,7 @@
+version: 1
+personal:
+  - schema: public
+    table: mascotas
+    column: nombre_mascota
+    category: identifier
+    reason: Nombre de la mascota, vinculable a su dueno
