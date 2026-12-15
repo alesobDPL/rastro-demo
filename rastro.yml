@@ -5,3 +5,13 @@ personal:
     column: nombre_mascota
     category: identifier
     reason: Nombre de la mascota, vinculable a su dueno
+  - schema: public
+    table: mascotas
+    column: diagnostico_mascota
+    category: sensitive
+    reason: Diagnostico de salud de la mascota, asociado a su dueno
+  - schema: public
+    table: mascotas
+    column: email_dueno
+    category: contact
+    reason: Correo de contacto del dueno
